@@ -1,0 +1,16 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "ASCII Tree",
+  "scopeName": "text.ascii-tree",
+  "patterns": [
+    {
+      "include": "#ascii"
+    }
+  ],
+  "repository": {
+    "ascii": {
+      "name": "comment.line.tree.ascii-tree",
+      "match": "[│├└─┬┼┤┴|\\+\\-`']+"
+    }
+  }
+}

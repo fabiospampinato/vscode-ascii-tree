@@ -1,0 +1,23 @@
+root
+|-- child1
+|   |-- grandchild1
+|   |   `-- great
+|   `-- grandchild2
+`-- child2
+
+my-app@1.0.0 /Users/fabio/my-app
+├─┬ dep1@1.0.0
+│ ├── dep2@1.0.0
+│ │   └── dep3@1.0.0
+│ └── dep4@1.0.0
+└── dep5@2.0.0
+  └── dep6@1.0.0
+
+project
+├── src
+│   ├── index.ts
+│   │   ├── utils.ts
+│   │   └── config.ts
+│   └── app.ts
+├── package.json
+└── README.md

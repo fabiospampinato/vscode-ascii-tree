@@ -1,0 +1,9 @@
+resources/**/*.afdesign
+resources/**/*.afphoto
+resources/**/*.gif
+resources/**/*.mp4
+resources/logo.png
+resources/**/*.txt
+
+src
+node_modules
